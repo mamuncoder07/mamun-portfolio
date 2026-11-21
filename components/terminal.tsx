@@ -27,6 +27,7 @@ export function TerminalSection() {
   const [sequence, setSequence] = useState(0);
   const bottomRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
+    if (history.length === 0) return;
     bottomRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
   }, [history]);
   function submit(event: FormEvent<HTMLFormElement>) {
