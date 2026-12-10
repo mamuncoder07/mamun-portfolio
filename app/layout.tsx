@@ -6,6 +6,7 @@ import { SiteNav } from "@/components/site-nav";
 import { Assistant } from "@/components/assistant";
 import { portfolio } from "@/config/portfolio";
 import { SocialFooter } from "@/components/social-footer";
+import { Analytics } from "@vercel/analytics/next";
 
 const title = "Mamun Reja | AI/ML Engineer & Data Scientist";
 const description = "Explore the projects, technical skills, and learning journey of Mamun Reja, an aspiring AI/ML Engineer and Data Science enthusiast.";
@@ -52,6 +53,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           </div>
         </footer>
         <Assistant />
+        <Analytics />
       </body>
     </html>
   );
